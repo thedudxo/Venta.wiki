@@ -1,11 +1,11 @@
 You're free to use your own conventions, of course. but this is what I use.
 
 # Naming
-## prefix
+## Prefix
 * `On` For regular events.
 * `Once` For events using the `SendOnlyOnce` option.
 
-## matching
+## Matching
 Interface, EventSender, and method names should match.
 ```    
 interface IOnMyEventName
