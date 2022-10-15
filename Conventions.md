@@ -15,6 +15,7 @@ interface IOnMyEventName
 
 EventSender<IOnMyEventName> OnMyEventName = new();
 ```
+## Omissions
 EventSender names may omit the event prefix, within classes that have feilds/properties of only events, and only of one type.
 
 For example, the following class omits `On` from both `clickedButton` and `pressedKey`.
