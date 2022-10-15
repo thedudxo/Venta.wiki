@@ -17,7 +17,7 @@ EventSender<IOnMyEventName> OnMyEventName = new();
 ```
 EventSender names may omit the event prefix, within classes that have feilds/properties of only events, and only of one type.
 
-For example, the following class Omits `On` from both `Thing` and `OtherThing`.
+For example, the following class omits `On` from both `clickedButton` and `pressedKey`.
 ```
 internal class MyEvents
 {
